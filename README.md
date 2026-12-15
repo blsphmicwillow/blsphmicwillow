@@ -54,16 +54,16 @@ I use Claude, Freebuff and DeepSeek while I work. I still read what comes back a
 
 ## What I am building
 
-### [OpenBeats](https://github.com/blsphmicwillow/OpenBeats)
-*An open-source beatmaking studio for Linux, Windows and macOS.*
+### [Synthra](https://github.com/blsphmicwillow/Synthra)
+*An open-source beatmaking studio for the desktop, written in Rust.*
 
-Channel rack, step sequencer, piano roll, playlist and mixer, running on a native Rust/CPAL engine with a React and Web Audio front end that still works in a browser.
+Channel rack, step sequencer, piano roll, playlist and mixer, running on a native Rust/CPAL audio engine with an interface drawn on the GPU with GPUI. No web view, no Node. Linux, Windows and macOS.
 
 <p>
-  <img src="https://img.shields.io/github/v/release/blsphmicwillow/OpenBeats?label=release&style=flat&labelColor=1a0f1e&color=b48ab6&logo=github&logoColor=white" alt="Latest release" />
-  <img src="https://img.shields.io/github/stars/blsphmicwillow/OpenBeats?label=stars&style=flat&labelColor=1a0f1e&color=b48ab6&logo=github&logoColor=white" alt="Stars" />
-  <img src="https://img.shields.io/github/actions/workflow/status/blsphmicwillow/OpenBeats/release.yml?label=build&style=flat&labelColor=1a0f1e&color=b48ab6&logo=githubactions&logoColor=white" alt="Release build" />
-  <img src="https://img.shields.io/github/license/blsphmicwillow/OpenBeats?label=license&style=flat&labelColor=1a0f1e&color=b48ab6" alt="License" />
+  <img src="https://img.shields.io/github/v/release/blsphmicwillow/Synthra?label=release&style=flat&labelColor=1a0f1e&color=b48ab6&logo=github&logoColor=white" alt="Latest release" />
+  <img src="https://img.shields.io/github/stars/blsphmicwillow/Synthra?label=stars&style=flat&labelColor=1a0f1e&color=b48ab6&logo=github&logoColor=white" alt="Stars" />
+  <img src="https://img.shields.io/github/actions/workflow/status/blsphmicwillow/Synthra/release.yml?label=build&style=flat&labelColor=1a0f1e&color=b48ab6&logo=githubactions&logoColor=white" alt="Release build" />
+  <img src="https://img.shields.io/github/license/blsphmicwillow/Synthra?label=license&style=flat&labelColor=1a0f1e&color=b48ab6" alt="License" />
 </p>
 
 ### [ashesofmodernity.dev](https://github.com/blsphmicwillow/ashesofmodernity.dev)
