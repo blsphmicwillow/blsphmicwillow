@@ -69,28 +69,11 @@ Channel rack, step sequencer, piano roll, playlist and mixer, running on a nativ
   <img src="https://img.shields.io/github/license/blsphmicwillow/Synthra?label=license&style=flat&labelColor=1a0f1e&color=b48ab6" alt="License" />
 </p>
 
-### [ashesofmodernity.dev](https://github.com/blsphmicwillow/ashesofmodernity.dev)
-*My personal site.*
-
-HTML and CSS on GitHub Pages.
-
-<p>
-  <img src="https://img.shields.io/website?url=https%3A%2F%2Fashesofmodernity.dev&label=site&up_message=online&down_message=offline&style=flat&labelColor=1a0f1e&color=b48ab6&logo=firefoxbrowser&logoColor=white&cacheSeconds=1800" alt="Site status" />
-</p>
-
 ### More public repositories
 
 <!-- repos:start -->
-- **[blsphmicwillow](https://github.com/blsphmicwillow/blsphmicwillow)** · updated 15 Dec 2026  
-  Profile README: what I build and what I build it with
-- **[wide-internet-watchlist](https://github.com/blsphmicwillow/wide-internet-watchlist)** · `JavaScript` `HTML` `CSS` · updated 15 Dec 2026  
-  Public registry of prohibited technology practices, and the manifesto that defines them.
 - **[reverse-toolkit](https://github.com/blsphmicwillow/reverse-toolkit)** · `Rust` `Java` `Shell` `Python` `PowerShell` `NSIS` · updated 10 Dec 2026  
   Reverse Toolkit (REA): automatic static reverse-engineering app - feed it any app or binary, get hashes, decrypt, decompile, clean source, rebuild kit, instructions. Cross-platform.
-- **[Forsteri](https://github.com/blsphmicwillow/Forsteri)** · `Rust` `Shell` `QML` `Python` `CSS` · updated 25 Nov 2026  
-  Forsteri OS: Arch-based distribution, forst package manager, and Frost NT personality
-- **[FosteriOS](https://github.com/blsphmicwillow/FosteriOS)** · `C` `Shell` `Makefile` · updated 25 Nov 2026  
-  Forsteri OS: NT-compatible kernel work (planning stage)
 <!-- repos:end -->
 
 <sub>This list comes from GitHub and refreshes itself every six hours, so new public repositories show up here on their own.</sub>

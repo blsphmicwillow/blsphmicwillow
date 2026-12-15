@@ -9,7 +9,14 @@ from datetime import datetime
 from pathlib import Path
 
 USER = "blsphmicwillow"
-FEATURED = {"Synthra", "ashesofmodernity.dev"}  # written out by hand above the list
+FEATURED = {"Synthra"}  # written out by hand above the list
+HIDDEN = {  # owned repos kept off the profile list on purpose
+    "ashesofmodernity.dev",
+    "blsphmicwillow",
+    "Forsteri",
+    "FosteriOS",
+    "wide-internet-watchlist",
+}
 START = "<!-- repos:start -->"
 END = "<!-- repos:end -->"
 README = Path("README.md")
@@ -45,7 +52,7 @@ def main():
     repos = api("https://api.github.com/users/%s/repos?per_page=100&type=owner&sort=pushed" % USER)
     repos = [
         r for r in repos
-        if not r["fork"] and r["owner"]["login"].lower() == USER and r["name"] not in FEATURED
+        if not r["fork"] and r["owner"]["login"].lower() == USER and r["name"] not in FEATURED and r["name"] not in HIDDEN
     ]
     repos.sort(key=lambda r: r["pushed_at"], reverse=True)
 
