@@ -1,0 +1,36 @@
+name: Update repository list
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - .github/workflows/update-repos.yml
+      - .github/scripts/update_repos.py
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Regenerate the repository list
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/update_repos.py
+      - name: Commit when the list changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet README.md; then
+            echo "No change."
+          else
+            git add README.md
+            git commit -m "Update the repository list"
+            git push
+          fi

@@ -37,15 +37,18 @@ Arch has been my main system since September 2025. zsh in kitty, and the editor 
 </p>
 
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=vscodium,vim,neovim,kitty" height="44" alt="VSCodium, Vim, Neovim, kitty" />
-  <img src="https://img.shields.io/badge/zsh-b48ab6?style=flat" height="26" alt="zsh" />
+  <img src="https://img.shields.io/badge/VSCodium-b48ab6?style=flat&labelColor=1a0f1e&color=b48ab6&logo=vscodium&logoColor=white" height="26" alt="VSCodium" />
+  <img src="https://img.shields.io/badge/Vim-b48ab6?style=flat&labelColor=1a0f1e&color=b48ab6&logo=vim&logoColor=white" height="26" alt="Vim" />
+  <img src="https://img.shields.io/badge/Neovim-b48ab6?style=flat&labelColor=1a0f1e&color=b48ab6&logo=neovim&logoColor=white" height="26" alt="Neovim" />
+  <img src="https://img.shields.io/badge/kitty-b48ab6?style=flat&labelColor=1a0f1e&color=b48ab6&logo=kitty&logoColor=white" height="26" alt="kitty" />
+  <img src="https://img.shields.io/badge/zsh-b48ab6?style=flat&labelColor=1a0f1e&color=b48ab6&logo=zsh&logoColor=white" height="26" alt="zsh" />
   <br />
   <sub><i>editors and terminal</i></sub>
 </p>
 
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=claude" height="40" alt="Claude" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=deepseek" height="40" alt="DeepSeek" />
+  <img src="https://img.shields.io/badge/Claude-b48ab6?style=flat&labelColor=1a0f1e&color=b48ab6&logo=claude&logoColor=white" height="26" alt="Claude" />
+  <img src="https://img.shields.io/badge/DeepSeek-b48ab6?style=flat&labelColor=1a0f1e&color=b48ab6&logo=deepseek&logoColor=white" height="26" alt="DeepSeek" />
   <br />
   <sub><i>with AI assistance</i></sub>
 </p>
@@ -74,6 +77,23 @@ HTML and CSS on GitHub Pages.
 <p>
   <img src="https://img.shields.io/website?url=https%3A%2F%2Fashesofmodernity.dev&label=site&up_message=online&down_message=offline&style=flat&labelColor=1a0f1e&color=b48ab6&logo=firefoxbrowser&logoColor=white&cacheSeconds=1800" alt="Site status" />
 </p>
+
+### More public repositories
+
+<!-- repos:start -->
+- **[blsphmicwillow](https://github.com/blsphmicwillow/blsphmicwillow)** · updated 15 Dec 2026  
+  Profile README: what I build and what I build it with
+- **[wide-internet-watchlist](https://github.com/blsphmicwillow/wide-internet-watchlist)** · `JavaScript` `HTML` `CSS` · updated 15 Dec 2026  
+  Public registry of prohibited technology practices, and the manifesto that defines them.
+- **[reverse-toolkit](https://github.com/blsphmicwillow/reverse-toolkit)** · `Rust` `Java` `Shell` `Python` `PowerShell` `NSIS` · updated 10 Dec 2026  
+  Reverse Toolkit (REA): automatic static reverse-engineering app - feed it any app or binary, get hashes, decrypt, decompile, clean source, rebuild kit, instructions. Cross-platform.
+- **[Forsteri](https://github.com/blsphmicwillow/Forsteri)** · `Rust` `Shell` `QML` `Python` `CSS` · updated 25 Nov 2026  
+  Forsteri OS: Arch-based distribution, forst package manager, and Frost NT personality
+- **[FosteriOS](https://github.com/blsphmicwillow/FosteriOS)** · `C` `Shell` `Makefile` · updated 25 Nov 2026  
+  Forsteri OS: NT-compatible kernel work (planning stage)
+<!-- repos:end -->
+
+<sub>This list comes from GitHub and refreshes itself every six hours, so new public repositories show up here on their own.</sub>
 
 <details>
 <summary>Three more, private for now</summary>
