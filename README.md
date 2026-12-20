@@ -72,6 +72,8 @@ Channel rack, step sequencer, piano roll, playlist and mixer, running on a nativ
 ### More public repositories
 
 <!-- repos:start -->
+- **[trace-recurse](https://github.com/blsphmicwillow/trace-recurse)** · `Rust` `Inno Setup` · updated 20 Dec 2026  
+  Science of competition. Four games against an AI you can watch think.
 - **[reverse-toolkit](https://github.com/blsphmicwillow/reverse-toolkit)** · `Rust` `Java` `Shell` `Python` `PowerShell` `NSIS` · updated 10 Dec 2026  
   Reverse Toolkit (REA): automatic static reverse-engineering app - feed it any app or binary, get hashes, decrypt, decompile, clean source, rebuild kit, instructions. Cross-platform.
 <!-- repos:end -->
