@@ -72,6 +72,8 @@ Channel rack, step sequencer, piano roll, playlist and mixer, running on a nativ
 ### More public repositories
 
 <!-- repos:start -->
+- **[restudio](https://github.com/blsphmicwillow/restudio)** · `Rust` · updated 25 Dec 2026  
+  Roblox Studio on Linux, in your own colours
 - **[trace-recurse](https://github.com/blsphmicwillow/trace-recurse)** · `Rust` `Inno Setup` · updated 20 Dec 2026  
   Science of competition. Four games against an AI you can watch think.
 - **[reverse-toolkit](https://github.com/blsphmicwillow/reverse-toolkit)** · `Rust` `Java` `Shell` `Python` `PowerShell` `NSIS` · updated 10 Dec 2026  
